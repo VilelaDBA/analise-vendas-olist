@@ -4,7 +4,7 @@ Projeto de análise de dados com SQL Server e Power BI, usando o dataset públic
 "Brazilian E-Commerce Public Dataset by Olist" (Kaggle), com cerca de 100 mil pedidos.
 
 ## Dashboard
-![Dashboard](dashboard_olist.png.png)
+![Dashboard](dashboard_olist.png)
 
 ## Ferramentas
 SQL Server (T-SQL), SSMS e Power BI.
