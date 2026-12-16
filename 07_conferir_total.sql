@@ -1,0 +1,1 @@
+SELECT SUM(price) AS receita_total FROM olist.dbo.vw_order_items;
